@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matthew Elias Moutos — User Research & Insights</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Case study password modal -->
+  <div id="cs-modal" role="dialog" aria-modal="true" aria-labelledby="cs-modal-title">
+    <div class="gate-card">
+      <div class="gate-lock-icon">
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="4.5" y="10.5" width="15" height="11" rx="2" fill="#4F46E5"/>
+          <path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="12" cy="16" r="1.5" fill="#fff"/>
+        </svg>
+      </div>
+      <div class="gate-title" id="cs-modal-title">This case study is protected</div>
+      <div class="gate-body-text">This content is shared selectively with recruiters and hiring managers. Please enter the password to continue.</div>
+      <label for="pw-input">Password</label>
+      <input type="password" id="pw-input" placeholder="Enter password" autocomplete="current-password" />
+      <button id="pw-submit">Continue</button>
+      <div class="gate-error" id="pw-error"></div>
+    </div>
+  </div>
+
+  <!-- Mobile top bar -->
+  <div class="mobile-topbar">
+    <button class="hamburger" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="mobile-topbar-name" href="index.html">Matthew Elias Moutos</a>
+  </div>
+  <div class="nav-backdrop"></div>
+
+  <!-- Sidebar -->
+  <nav id="sidebar">
+    <div class="nav-identity">
+      <a class="name" href="index.html">Matthew Elias Moutos</a>
+      <div class="role">User Research & Insights</div>
+    </div>
+
+    <div class="nav-section-label">Work</div>
+    <ul class="nav-links">
+      <li><a href="case-study-1.html">Global Payments System</a></li>
+      <li><a href="case-study-2.html">Modern Work in Seoul</a></li>
+      <li><a href="case-study-3.html">Beautiful by Default</a></li>
+      <li><a href="case-study-4.html">Developer Funnel</a></li>
+      <li><a href="case-study-5.html">Pioneering AI in Research</a></li>
+      <li><a href="case-study-6.html">Setting the Quality Bar</a></li>
+    </ul>
+
+    <div class="nav-divider"></div>
+
+    <div class="nav-section-label">About</div>
+    <ul class="nav-links">
+      <li><a href="#about">About me</a></li>
+      <li><a href="#resume">Résumé</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-footer">
+      <a href="mailto:Matthewelias90@gmail.com">Matthewelias90@gmail.com</a>
+      <a href="https://linkedin.com/in/MatthewEliasMoutos" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="section-label">Industry Research Portfolio</div>
+      <h1>Evidence that<br>changes decisions.</h1>
+      <p class="hero-intro">
+        I turn ambiguous research questions into decisions teams can act on — which markets to enter, which value propositions to back, and how to make in-product flows fit seamlessly into people's lives and businesses.
+        <br><br>
+        Understanding people is the input, not the goal. My edge is what happens next — translating messy, ambiguous human context into a structured argument that shifts a roadmap, kills a flawed recommendation, or reframes an entire workstream. That's the gap between a researcher who produces findings and one who produces decisions, and it's where I've spent nine years: across big tech, government digital services, and global financial platforms.
+      </p>
+      <div class="hero-chips">
+        <span class="chip">Generative &amp; Ethnographic</span>
+        <span class="chip">Evaluative &amp; Usability</span>
+        <span class="chip">Survey Design &amp; Stats</span>
+        <span class="chip">Multi-market / Cross-cultural</span>
+        <span class="chip">Stakeholder Influence</span>
+        <span class="chip">AI-augmented Research</span>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+      <div class="section-label">Selected Work</div>
+      <h2>Case Studies</h2>
+      <div class="case-cards">
+
+        <!-- Card 1 — Global Marketplace -->
+        <a class="case-card" href="case-study-1.html">
+          <div class="case-card-body">
+            <div class="case-card-meta">Sparkler (PA Consulting) · 2019</div>
+            <div class="case-card-title">Building a New Payments System for a Global Marketplace</div>
+            <p class="case-card-desc">Multi-market service-design research that guided a marketplace's move from third-party-managed to self-managed payments — currency, FX, fees, and reconciliation at the centre. De-risked the migration and shaped a system that shipped to 10 markets.</p>
+            <div class="case-tags"><span class="case-tag">In-depth Interviews</span><span class="case-tag">Usability Labs</span><span class="case-tag">Concept Testing</span><span class="case-tag">Multi-market</span></div>
+          </div>
+          <div class="case-card-illus">
+            <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="100" y="22" text-anchor="middle" font-size="8" fill="#9CA3AF" font-family="Inter,sans-serif">Researched in 5 markets</text>
+              <g>
+                <circle cx="44" cy="48" r="8" fill="#4F46E5"/><circle cx="72" cy="48" r="8" fill="#4F46E5"/><circle cx="100" cy="48" r="8" fill="#4F46E5"/><circle cx="128" cy="48" r="8" fill="#4F46E5"/><circle cx="156" cy="48" r="8" fill="#4F46E5"/>
+              </g>
+              <path d="M100 66 L100 96" stroke="#C7D2FE" stroke-width="2"/><path d="M94 90 L100 98 L106 90" stroke="#C7D2FE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="100" y="120" text-anchor="middle" font-size="8" fill="#9CA3AF" font-family="Inter,sans-serif">Rolled out to 10 markets</text>
+              <g>
+                <circle cx="26" cy="146" r="7" fill="#4F46E5"/><circle cx="44" cy="146" r="7" fill="#4F46E5"/><circle cx="62" cy="146" r="7" fill="#4F46E5"/><circle cx="80" cy="146" r="7" fill="#4F46E5"/><circle cx="98" cy="146" r="7" fill="#4F46E5"/>
+                <circle cx="116" cy="146" r="7" fill="#C7D2FE"/><circle cx="134" cy="146" r="7" fill="#C7D2FE"/><circle cx="152" cy="146" r="7" fill="#C7D2FE"/><circle cx="170" cy="146" r="7" fill="#C7D2FE"/><circle cx="188" cy="146" r="7" fill="#C7D2FE"/>
+              </g>
+            </svg>
+          </div>
+          <div class="card-lock-badge" aria-label="Password protected"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4.5" y="10.5" width="15" height="11" rx="2" fill="#6B7280"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.5" fill="#fff"/></svg></div>
+        </a>
+
+        <!-- Card 2 — Seoul -->
+        <a class="case-card" href="case-study-2.html">
+          <div class="case-card-body">
+            <div class="case-card-meta">Sparkler (PA Consulting) · 2019</div>
+            <div class="case-card-title">Modern Work in Seoul</div>
+            <p class="case-card-desc">A multi-method ethnography of how people actually work in Seoul — online diaries, four-hour in-home and in-workspace immersions, and co-working-space exploration — to shape a global tech company's hardware and services strategy. Findings shipped into laptops, headphones, accessory bundles, and support.</p>
+            <div class="case-tags"><span class="case-tag">Ethnography</span><span class="case-tag">Online Diaries</span><span class="case-tag">Contextual Inquiry</span><span class="case-tag">Video Activation</span></div>
+          </div>
+          <div class="case-card-illus">
+            <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="16" y="26" width="168" height="30" rx="4" fill="#C7D2FE"/>
+              <text x="100" y="46" text-anchor="middle" font-size="9" fill="#3730A3" font-weight="600" font-family="Inter,sans-serif">15 diaries</text>
+              <polygon points="16,56 184,56 150,86 50,86" fill="#C7D2FE" opacity="0.4"/>
+              <rect x="50" y="86" width="100" height="30" rx="4" fill="#818CF8"/>
+              <text x="100" y="106" text-anchor="middle" font-size="9" fill="#fff" font-weight="600" font-family="Inter,sans-serif">5 immersions</text>
+              <polygon points="50,116 150,116 132,146 68,146" fill="#818CF8" opacity="0.4"/>
+              <rect x="68" y="146" width="64" height="26" rx="4" fill="#4F46E5"/>
+              <text x="100" y="163" text-anchor="middle" font-size="8" fill="#fff" font-weight="600" font-family="Inter,sans-serif">10 spaces</text>
+            </svg>
+          </div>
+          <div class="card-lock-badge" aria-label="Password protected"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4.5" y="10.5" width="15" height="11" rx="2" fill="#6B7280"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.5" fill="#fff"/></svg></div>
+        </a>
+
+        <!-- Card 3 — Beautiful by Default -->
+        <a class="case-card" href="case-study-3.html">
+          <div class="case-card-body">
+            <div class="case-card-meta">Meta · Reality Labs · 2025–26</div>
+            <div class="case-card-title">Beautiful by Default</div>
+            <p class="case-card-desc">Third-party apps looked wrong, so I stood up a cross-org workstream to fix it — and ran its founding research. AI-assisted evaluation of competitor and in-house docs plus multi-market developer interviews proved the problem was discovery, not quality — deferring a multi-quarter library rebuild and shipping portal fixes within hours.</p>
+            <div class="case-tags"><span class="case-tag">AI-assisted Eval</span><span class="case-tag">Competitive Benchmarking</span><span class="case-tag">IA / Discoverability</span><span class="case-tag">Workstream Leadership</span></div>
+          </div>
+          <div class="case-card-illus">
+            <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <line x1="20" y1="160" x2="185" y2="160" stroke="#D1D5DB" stroke-width="1"/>
+              <line x1="20" y1="120" x2="185" y2="120" stroke="#E5E7EB" stroke-width="0.5" stroke-dasharray="3 3"/>
+              <line x1="20" y1="80"  x2="185" y2="80"  stroke="#E5E7EB" stroke-width="0.5" stroke-dasharray="3 3"/>
+              <line x1="20" y1="40"  x2="185" y2="40"  stroke="#E5E7EB" stroke-width="0.5" stroke-dasharray="3 3"/>
+              <rect x="40"  y="36"  width="30" height="124" rx="3" fill="#4F46E5"/>
+              <rect x="92"  y="120" width="30" height="40"  rx="3" fill="#C7D2FE"/>
+              <rect x="144" y="138" width="30" height="22"  rx="3" fill="#C7D2FE"/>
+              <text x="55"  y="30"  text-anchor="middle" font-size="9"   fill="#4F46E5" font-weight="600" font-family="Inter,sans-serif">5+</text>
+              <text x="107" y="114" text-anchor="middle" font-size="8"   fill="#9CA3AF" font-family="Inter,sans-serif">2</text>
+              <text x="159" y="132" text-anchor="middle" font-size="8"   fill="#9CA3AF" font-family="Inter,sans-serif">1</text>
+              <text x="55"  y="173" text-anchor="middle" font-size="7.5" fill="#6B7280" font-family="Inter,sans-serif">Meta</text>
+              <text x="107" y="173" text-anchor="middle" font-size="7.5" fill="#9CA3AF" font-family="Inter,sans-serif">Apple</text>
+              <text x="159" y="173" text-anchor="middle" font-size="7.5" fill="#9CA3AF" font-family="Inter,sans-serif">Google</text>
+              <text x="20" y="18" font-size="8" fill="#6B7280" font-family="Inter,sans-serif">Clicks to find the component set</text>
+            </svg>
+          </div>
+          <div class="card-lock-badge" aria-label="Password protected"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4.5" y="10.5" width="15" height="11" rx="2" fill="#6B7280"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.5" fill="#fff"/></svg></div>
+        </a>
+
+        <!-- Card 4 — Developer Funnel -->
+        <a class="case-card" href="case-study-4.html">
+          <div class="case-card-body">
+            <div class="case-card-meta">Meta · Reality Labs · 2025</div>
+            <div class="case-card-title">Developer Funnel: Awareness &amp; Conversion</div>
+            <p class="case-card-desc">A large quant study (n=1,441, 5 markets) mapping the developer journey from awareness to intent — exposing a critical undecided segment, a messaging mismatch, and (via logistic regression) the levers that actually drive conversion: funding access, monetisation clarity, and the India/Brazil opportunity. Drove a GTM pivot from selling capability to proving profit.</p>
+            <div class="case-tags"><span class="case-tag">Survey Design</span><span class="case-tag">Logistic Regression</span><span class="case-tag">Funnel Analysis</span><span class="case-tag">Segmentation</span></div>
+          </div>
+          <div class="case-card-illus">
+            <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="16" y="14" width="168" height="26" rx="4" fill="#C7D2FE"/>
+              <text x="100" y="31" text-anchor="middle" font-size="8" fill="#3730A3" font-weight="600" font-family="Inter,sans-serif">100% all developers</text>
+              <polygon points="16,40 184,40 168,56 32,56" fill="#C7D2FE" opacity="0.4"/>
+              <rect x="32" y="56" width="136" height="26" rx="4" fill="#A5B4FC"/>
+              <text x="100" y="73" text-anchor="middle" font-size="8" fill="#312E81" font-weight="600" font-family="Inter,sans-serif">42% aware</text>
+              <polygon points="32,82 168,82 150,98 50,98" fill="#A5B4FC" opacity="0.4"/>
+              <rect x="50" y="98" width="100" height="26" rx="4" fill="#818CF8"/>
+              <text x="100" y="115" text-anchor="middle" font-size="8" fill="#fff" font-weight="600" font-family="Inter,sans-serif">~25% consider</text>
+              <polygon points="50,124 150,124 134,140 66,140" fill="#818CF8" opacity="0.4"/>
+              <rect x="66" y="140" width="68" height="24" rx="4" fill="#4F46E5"/>
+              <text x="100" y="156" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="600" font-family="Inter,sans-serif">~8% intent</text>
+            </svg>
+          </div>
+          <div class="card-lock-badge" aria-label="Password protected"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4.5" y="10.5" width="15" height="11" rx="2" fill="#6B7280"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.5" fill="#fff"/></svg></div>
+        </a>
+
+        <!-- Card 5 — AI -->
+        <a class="case-card" href="case-study-5.html">
+          <div class="case-card-body">
+            <div class="case-card-meta">Meta · Reality Labs · 2025–26</div>
+            <div class="case-card-title">Pioneering AI in Research</div>
+            <p class="case-card-desc">A 0→1 live AI co-pilot ("Synthetic XFN") that augments moderated sessions in real time with cross-functional probing suggestions — plus "synthetic users" for continuous feature testing and LLM-accelerated synthesis. Built to augment researchers, not replace them, with rigour and compliance intact.</p>
+            <div class="case-tags"><span class="case-tag">0→1 Prototyping</span><span class="case-tag">Live AI Co-Pilot</span><span class="case-tag">Synthetic Users</span><span class="case-tag">LLM Synthesis</span></div>
+          </div>
+          <div class="case-card-illus">
+            <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="14" y="40" width="60" height="26" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+              <text x="44" y="56" text-anchor="middle" font-size="7.5" fill="#4F46E5" font-weight="600" font-family="Inter,sans-serif">Live audio</text>
+              <rect x="14" y="112" width="60" height="26" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+              <text x="44" y="124" text-anchor="middle" font-size="7" fill="#4F46E5" font-weight="600" font-family="Inter,sans-serif">"Second</text>
+              <text x="44" y="133" text-anchor="middle" font-size="7" fill="#4F46E5" font-weight="600" font-family="Inter,sans-serif">brain"</text>
+              <path d="M74 53 C 95 53, 95 82, 110 86" stroke="#C7D2FE" stroke-width="2" fill="none"/>
+              <path d="M74 125 C 95 125, 95 96, 110 92" stroke="#C7D2FE" stroke-width="2" fill="none"/>
+              <circle cx="124" cy="89" r="20" fill="#4F46E5"/>
+              <text x="124" y="86" text-anchor="middle" font-size="7" fill="#fff" font-weight="600" font-family="Inter,sans-serif">AI</text>
+              <text x="124" y="95" text-anchor="middle" font-size="6" fill="#C7D2FE" font-family="Inter,sans-serif">co-pilot</text>
+              <path d="M144 89 L162 89" stroke="#C7D2FE" stroke-width="2"/><path d="M157 84 L164 89 L157 94" stroke="#C7D2FE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="166" y="58" width="30" height="16" rx="4" fill="#C7D2FE"/><text x="181" y="69" text-anchor="middle" font-size="6.5" fill="#3730A3" font-weight="600" font-family="Inter,sans-serif">Eng</text>
+              <rect x="166" y="80" width="30" height="16" rx="4" fill="#A5B4FC"/><text x="181" y="91" text-anchor="middle" font-size="6.5" fill="#fff" font-weight="600" font-family="Inter,sans-serif">Design</text>
+              <rect x="166" y="102" width="30" height="16" rx="4" fill="#818CF8"/><text x="181" y="113" text-anchor="middle" font-size="6.5" fill="#fff" font-weight="600" font-family="Inter,sans-serif">PM</text>
+              <text x="100" y="172" text-anchor="middle" font-size="7" fill="#9CA3AF" font-family="Inter,sans-serif">Real-time cross-functional prompts</text>
+            </svg>
+          </div>
+          <div class="card-lock-badge" aria-label="Password protected"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4.5" y="10.5" width="15" height="11" rx="2" fill="#6B7280"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.5" fill="#fff"/></svg></div>
+        </a>
+
+        <!-- Card 6 — Quality Bar -->
+        <a class="case-card" href="case-study-6.html">
+          <div class="case-card-body">
+            <div class="case-card-meta">Meta · Reality Labs · 2025–26</div>
+            <div class="case-card-title">Setting the Quality Bar for Developer Journeys</div>
+            <p class="case-card-desc">As DRI, I designed and refined the system the org uses to measure the quality of its most important developer journeys — task-based quality scorecards with objective severity ratings — then drove the Android programme end-to-end. The approach scaled from one journey to others and then org-wide; the journey I led was rated AT RISK, triggering an engineering bug bash and 5+ shipped fixes.</p>
+            <div class="case-tags"><span class="case-tag">Usability Testing</span><span class="case-tag">Quality Scorecards</span><span class="case-tag">Longitudinal Programme</span><span class="case-tag">Research Leadership</span></div>
+          </div>
+          <div class="case-card-illus">
+            <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="18" y="16" font-size="8" fill="#6B7280" font-family="Inter,sans-serif">Journey quality scorecard</text>
+              <rect x="18" y="26" width="38" height="20" rx="3" fill="#C7D2FE"/><rect x="62" y="26" width="38" height="20" rx="3" fill="#818CF8"/><rect x="106" y="26" width="38" height="20" rx="3" fill="#4F46E5"/><rect x="150" y="26" width="34" height="20" rx="3" fill="#A5B4FC"/>
+              <rect x="18" y="50" width="38" height="20" rx="3" fill="#4F46E5"/><rect x="62" y="50" width="38" height="20" rx="3" fill="#A5B4FC"/><rect x="106" y="50" width="38" height="20" rx="3" fill="#C7D2FE"/><rect x="150" y="50" width="34" height="20" rx="3" fill="#818CF8"/>
+              <rect x="18" y="74" width="38" height="20" rx="3" fill="#818CF8"/><rect x="62" y="74" width="38" height="20" rx="3" fill="#4F46E5"/><rect x="106" y="74" width="38" height="20" rx="3" fill="#A5B4FC"/><rect x="150" y="74" width="34" height="20" rx="3" fill="#C7D2FE"/>
+              <rect x="18" y="98" width="38" height="20" rx="3" fill="#A5B4FC"/><rect x="62" y="98" width="38" height="20" rx="3" fill="#C7D2FE"/><rect x="106" y="98" width="38" height="20" rx="3" fill="#818CF8"/><rect x="150" y="98" width="34" height="20" rx="3" fill="#4F46E5"/>
+              <rect x="56" y="138" width="88" height="24" rx="12" fill="#FEE2E2"/>
+              <text x="100" y="154" text-anchor="middle" font-size="10" fill="#B91C1C" font-weight="600" font-family="Inter,sans-serif">AT RISK</text>
+            </svg>
+          </div>
+          <div class="card-lock-badge" aria-label="Password protected"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4.5" y="10.5" width="15" height="11" rx="2" fill="#6B7280"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.5" fill="#fff"/></svg></div>
+        </a>
+
+      </div>
+      <p class="disclaimer">Note: Due to confidentiality constraints, all data, percentages, diagrams, and visualisations are directionally representative, not exact reproductions.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-label">About</div>
+      <div class="about-grid">
+        <div>
+          <h2>About me</h2>
+          <p>I'm a UX Researcher whose foundation is understanding people — what they need, how they behave, and their relationship to the technology around them. I pair deep qualitative and ethnographic insight with rigorous quantitative method to give teams both the insight and the confidence to act. Above all, I'm passionate about building things that actually help people.</p>
+          <p>I've led research across continents and domains — building a developer platform from 0→1 at Meta Reality Labs, and, through earlier agency work, for global technology companies, UK government services, and financial platforms across multiple markets. What I find most rewarding is influencing not just <em>what</em> gets built, but <em>how</em> teams think about the people they serve: I've helped teams replace flawed metrics, shift roadmap priorities, and build genuine empathy for people they'd never met.</p>
+          <p>I match the method to the level of ambiguity, treat storytelling as part of the research, and build AI into the workflow — live co-pilots, agentic evaluation, LLM-accelerated synthesis — always with rigour intact. Outside work, you'll find me designing and building furniture.</p>
+        </div>
+        <div>
+          <img class="about-photo" src="profile2.jpg" alt="Matthew Elias Moutos" />
+        </div>
+      </div>
+    </section>
+
+    <!-- RÉSUMÉ -->
+    <section id="resume">
+      <div class="section-label">Résumé</div>
+      <h2>Experience &amp; Skills</h2>
+
+      <div class="resume-section">
+        <div class="resume-section-title">Professional Experience</div>
+
+        <div class="resume-item">
+          <div class="resume-item-header"><span class="resume-item-title">Meta Reality Labs — Senior User Researcher</span><span class="resume-item-date">06/2022 – Ongoing · London</span></div>
+          <ul class="resume-bullets">
+            <li>Established the strategic "North Star" for Meta's Android developer ecosystem — mapped the end-to-end developer journey, defined core personas, and aligned Product and Engineering on a unified roadmap that directly influenced commercial outcomes.</li>
+            <li><strong>0 → 1 product strategy &amp; prototyping:</strong> led foundational and generative research for rapidly evolving digital experiences; spearheaded the prototyping of "Synthetic XFN," a live AI-assisted research tool to actively augment human moderation.</li>
+            <li><strong>Led strategic research in fast-moving, ambiguous product environments:</strong> executed research with unstable prototypes before critical launch deadlines, producing cadenced deliverables that balanced pace, quality, and breadth of focus.</li>
+            <li><strong>Championed human-centred design through executive immersion:</strong> designed a week-long programme immersing 20+ product leads in real user experiences; synthesised longitudinal study findings into compelling narratives that drove major strategic realignments.</li>
+            <li><strong>Agency management &amp; global scale:</strong> directed external research agencies and managed vendors to execute large-scale, complex field research projects, ensuring rigorous qualitative standards and operational excellence.</li>
+            <li><strong>AI landscape evaluation:</strong> continuously evaluated the vanguard of the AI tooling landscape to assess technical capabilities and drive adoption of emerging AI models across the UX discipline.</li>
+          </ul>
+        </div>
+
+        <div class="resume-item">
+          <div class="resume-item-header"><span class="resume-item-title">Snook — Senior User Researcher</span><span class="resume-item-date">09/2020 – 05/2022 · London</span></div>
+          <ul class="resume-bullets">
+            <li><strong>Cultivated high-performing research environments &amp; mentored talent:</strong> mentored 2 researchers to senior promotion through weekly 1:1s and hands-on guidance.</li>
+            <li><strong>Led end-to-end research for complex UK government digital services:</strong> managed contract workers across discovery, alpha, and beta phases, scoping strategic learning programmes for GDS, Home Office, NHS, and NHSX.</li>
+            <li><strong>Built trust in user-centred design with sceptical stakeholders:</strong> facilitated co-design and synthesis workshops with senior partners, aiming for progress over perfection while shaping team-level research strategy.</li>
+          </ul>
+        </div>
+
+        <div class="resume-item">
+          <div class="resume-item-header"><span class="resume-item-title">Sparkler (PA Consulting) — Design Researcher</span><span class="resume-item-date">04/2018 – 09/2020 · London</span></div>
+          <ul class="resume-bullets">
+            <li><strong>Designed &amp; delivered a global payments system evaluation:</strong> led a multi-market evaluation of financial ecosystems across 5 markets to guide eBay's transition from third-party processors (PayPal) to their proprietary managed payments platform — directly shaping a successful rollout across 10 global markets.</li>
+            <li><strong>Directed global multi-market usability research for leading tech brands:</strong> led studies for Google, Facebook, Microsoft, and eBay, communicating actionable insights via documentary-style films to unify product and marketing strategy.</li>
+          </ul>
+        </div>
+
+        <div class="resume-item">
+          <div class="resume-item-header"><span class="resume-item-title">KAE Consulting — Qualitative Research Consultant</span><span class="resume-item-date">09/2017 – 09/2018 · London</span></div>
+          <ul class="resume-bullets">
+            <li><strong>Led end-to-end qualitative research for financial-service clients:</strong> integrated marketing segmentation into research design for American Express, PayPal, Investec, and RBS.</li>
+          </ul>
+        </div>
+
+        <div class="resume-item">
+          <div class="resume-item-header"><span class="resume-item-title">Revealing Reality (ESRO) — Ethnographic (Design) Researcher</span><span class="resume-item-date">09/2016 – 08/2017 · London</span></div>
+          <ul class="resume-bullets">
+            <li><strong>Delivered ethnographic research with professionally filmed creative outputs:</strong> combined place-based, digital, and traditional methods with graphic data representation for the FCA, DWP, BBC, Money Advice Service, and Google.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">Research Methods</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Mixed Methods</span><span class="skill-tag">Generative / Foundational</span><span class="skill-tag">In-depth Interviews</span><span class="skill-tag">Ethnography</span><span class="skill-tag">Diary &amp; Video Studies</span><span class="skill-tag">Usability Testing</span><span class="skill-tag">Concept &amp; Prototype Testing</span><span class="skill-tag">Journey &amp; Service Mapping</span><span class="skill-tag">Co-design Workshops</span><span class="skill-tag">Survey Design</span><span class="skill-tag">Logistic Regression</span><span class="skill-tag">Competitive Analysis</span>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">Domains &amp; Leadership</div>
+        <div class="skill-tags">
+          <span class="skill-tag">0 → 1 Product Development</span><span class="skill-tag">Live AI Integration</span><span class="skill-tag">Strategy Definition</span><span class="skill-tag">Stakeholder Influence</span><span class="skill-tag">Agency Management</span><span class="skill-tag">Data Compliance / Privacy</span><span class="skill-tag">Developer Experience</span><span class="skill-tag">Multi-market &amp; Cross-cultural</span><span class="skill-tag">Mentorship &amp; Coaching</span><span class="skill-tag">Executive Storytelling</span>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">AI Tool Adoption</div>
+        <div class="skill-tags">
+          <span class="skill-tag">LLM-accelerated Synthesis</span><span class="skill-tag">Agentic Evaluation Frameworks</span><span class="skill-tag">AI-powered Tooling Validation</span>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">Education</div>
+        <div class="resume-item">
+          <div class="resume-item-header"><span class="resume-item-title">MSc Political Sociology (Merit)</span><span class="resume-item-date">2014 – 2015</span></div>
+          <div class="resume-item-sub">London School of Economics &amp; Political Science</div>
+        </div>
+        <div class="resume-item">
+          <div class="resume-item-header"><span class="resume-item-title">BA (Hons) Sociology (First Class Honours)</span><span class="resume-item-date">2009 – 2012</span></div>
+          <div class="resume-item-sub">University of the West of England</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-label">Contact</div>
+      <h2>Get in touch</h2>
+      <div class="contact-card">
+        <p>I'm always happy to connect with product teams, researchers, and people thinking carefully about how research can shape better products.</p>
+        <a class="contact-link" href="mailto:Matthewelias90@gmail.com"><div class="contact-link-icon">✉️</div>Matthewelias90@gmail.com</a>
+        <a class="contact-link" href="https://linkedin.com/in/MatthewEliasMoutos" target="_blank" rel="noopener"><div class="contact-link-icon">💼</div>linkedin.com/in/MatthewEliasMoutos</a>
+        <a class="contact-link" href="tel:+447539826994"><div class="contact-link-icon">📞</div>+44 7539 826994</a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
