@@ -8,7 +8,7 @@ The full case-study pages sit behind a light access gate; the access code is sha
 
 ## Structure
 - `index.html` — home (hero, selected work, about, résumé, contact)
-- `case-study-1.html` … `case-study-6.html` — full case-study pages
+- `case-study-1.html` … `case-study-5.html` — full case-study pages
 - `styles.css` — shared styling
 - `script.js` — access gate, navigation, mobile menu
 - `profile2.jpg` — profile photo
